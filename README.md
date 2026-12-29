@@ -1,5 +1,5 @@
-## Full-time Graduate Research Assistant (M.S. Student)
-Core research focuses on developing lightweight, edge-native Transformer architectures and driving practical AI Transformation (AX) across real-world systems.
+## Former Full-time Graduate Research Assistant (M.S. Student)
+AI Research, planning, and development. Core research focuses on developing lightweight, edge-native Transformer architectures and driving practical AI Transformation (AX) across real-world systems.
 
 ## Official Website
 - `MacArchive`: macarchive.co.kr
